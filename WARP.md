@@ -1,3 +1,5 @@
+> **DESCONTINUADO (nov/2026):** este projeto está inativo e não está em produção. Documento mantido só como registro histórico — veja o [README](README.md).
+
 # WARP.md
 
 This file provides guidance to WARP (warp.dev) when working with code in this repository.

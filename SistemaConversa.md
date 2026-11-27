@@ -1,3 +1,5 @@
+> **DESCONTINUADO (nov/2026):** este projeto está inativo e não está em produção. Documento mantido só como registro histórico — veja o [README](README.md).
+
 # Sistema Conversa Estagios
 
 Eu tenho um conjunto de relatórios de estágios do curso de engenharia elétrica, ênfase computação. Eles estão em diversas pastas do google drive e a maioria são passiveis de leitura (posso selecionar o texto do pdf). Eu preciso fazer um sistema web no qual o usuário consiga 'conversar' com os documentos dos relatórios de estágio fazendo perguntas e obtendo respostas restritas ao conteúdo desses documentos. O sistema deve fornecer informações sobre os projetos, empresas e estágios em si, restringindo fornecer informações pessoais dos estagiários ou gestores.

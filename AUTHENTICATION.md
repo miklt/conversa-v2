@@ -1,3 +1,5 @@
+> **DESCONTINUADO (nov/2026):** este projeto está inativo e não está em produção. Documento mantido só como registro histórico — veja o [README](README.md).
+
 # Sistema de Autenticação - Conversa Estágios
 
 ## Visão Geral

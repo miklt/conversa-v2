@@ -1,3 +1,5 @@
+> **DESCONTINUADO (nov/2026):** este projeto está inativo e não está em produção. Documento mantido só como registro histórico — veja o [README](README.md).
+
 # Conversa Estágios - Docker Setup
 
 Este guia mostra como executar o Conversa Estágios usando Docker.
